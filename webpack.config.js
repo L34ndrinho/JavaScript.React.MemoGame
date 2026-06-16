@@ -1,14 +1,15 @@
+const path = require('node:path')
 module.exports = {
-    entry: './src/index.js',
+    entry: './src/index.jsx',
     output: {
-        path: './dist',
+        path: path.resolve(__dirname, './dist'),
         filename: 'bundle.js',
     },
     module: {
         rules: [
             {
                 test: /\.jsx?$/,
-                exclude: 'node_modeules',
+                exclude: /node_modules/,
                 use: {
                     loader: 'babel-loader'
                }
