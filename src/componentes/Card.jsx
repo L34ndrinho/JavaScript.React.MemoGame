@@ -1,9 +1,9 @@
 import React from 'react'
 
-export function Card() { 
+export function Card({children}) { 
     return (
         <button style={style}>
-            😂
+            {children}
         </button>
     )
 }
